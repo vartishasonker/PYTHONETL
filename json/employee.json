@@ -1,0 +1,56 @@
+[{
+    "id":101,
+    "name":"awnish kumar",
+    "department":"ai",
+    "salary":"60000",
+    "rating":65,
+    "email":"awnishkumar@gmail.com"
+},
+{
+    "id":102,
+    "name":"ankit kumar",
+    "department":"da",
+    "salary":"70000",
+    "rating":82,
+    "email":"ankitkumar@gmail.com"
+},
+{
+    "id":103,
+    "name":"amar kumar",
+    "department":"backend",
+    "salary":50000,
+    "rating":63,
+    "email":"AMARKUMAR@GMAIL.COM"
+},
+{
+    "id":104,
+    "name":"rahul kumar",
+    "department":"ml",
+    "salary":"90000",
+    "rating":50,
+    "email":"rahulkumar@gmail.com"
+},
+{
+    "id":105,
+    "name":"riya",
+    "department":"ai",
+    "salary":60000,
+    "rating":39,
+    "email":"riya@gmail.com"
+},
+{
+    "id":106,
+    "name":"trisha",
+    "department":"da",
+    "salary":80000,
+    "rating":98,
+    "email":"trisha@gmail.com"
+},
+{
+    "id":106,
+    "name":"trisha",
+    "department":"da",
+    "salary":80000,
+    "rating":98,
+    "email":"trisha@gmail.com"
+}]
